@@ -8,3 +8,5 @@
 - [Hack your brain with powerlifting](https://www.youtube.com/watch?v=WxN9VzwoGGw)
 - [Ben Jordan](https://www.youtube.com/@BennJordan)
 - [Sexism in Video Game Characters](https://www.youtube.com/watch?app=desktop&v=3YluLxHfSHU&feature=youtu.be)
+- [Community organization - Black flag civilian](https://www.youtube.com/watch?v=Jd-PdPWs8ss) #solarpunk
+- [Solarpunk projects (pragmatic and political)](https://www.youtube.com/watch?app=desktop&v=O3R6s61wxg8&feature=youtu.be) #solarpunk
