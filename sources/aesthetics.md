@@ -33,3 +33,8 @@
 - [Website motion system - motion dev](https://motion.dev/)
 - [Free UI assets - kokonut ui](https://kokonutui.com/)
 - [minimal data display - bklt](https://bklit.com/)
+- [cool worldbuilding art](https://www.instagram.com/p/DfTB8LyjZ0e/?utm_source=ig_web_copy_link) #art
+- [Cosplay - intricate detailed work](https://www.instagram.com/lulu_pawtech?utm_source=ig_web_button_share_sheet&vrfl=ZDNlZDc0MzIxNw%3D%3D)
+- [Erra Stage visuals](https://www.instagram.com/reel/DVmUQ31kgK9/)
+- [Finals - Vaiiya ads](https://www.youtube.com/watch?v=bDanGEElmSI)
+- [Finals - Engimo ad](https://www.youtube.com/watch?v=gM1mMe8xVNE&list=PL5RMsoXv4Z8akb6lBsy2Wi7aiCipB5H9N&index=7)
